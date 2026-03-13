@@ -81,4 +81,4 @@ Built with **CustomTkinter**, Ellena features a sleek, dark-themed responsive in
 ---
 
 ### 👨‍💻 Developed By
-An advanced R&D project by **uitachi18**. Built for the future of decentralized AI education.
+An advanced R&D project by **Gaurav**. Built for the future of decentralized AI education.
